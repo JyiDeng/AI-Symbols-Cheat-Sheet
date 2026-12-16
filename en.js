@@ -17,7 +17,7 @@ Indicator function|Returns 1 when the true and predicted classes match and 0 oth
 Proportionality|The two sides differ by a positive factor independent of x. For discrete x, divide each weight by the sum of all weights to obtain probabilities.
 Vector norm|For p ≥ 1, choosing 1 gives the sum of absolute values and choosing 2 gives Euclidean length. A superscript 2 squares the norm.`,
 `Probability & statistics|Identify the random variables, the observed quantities and the parameters to estimate.
-Joint probability|For discrete variables this is the probability that X equals x and Y equals y. A comma after a conditioning bar separates given quantities.
+Joint probability|The comma in p(x, y) means “and”. Read ∣ as “given”. The event of interest goes on the left and the known conditions on the right.<br><br>Let A mean heavy traffic, B rain and C morning rush hour. Of 100 observations, 20 had rain and 12 of those had heavy traffic.<br><br>p(A, B) counts both events together, giving 12/100 = 12%. For p(A ∣ B), count only rainy observations, giving 12/20 = 60%. Thus 60% × 20% = 12%.<br><br>In p(A ∣ B, C), the comma separates two conditions. Among rainy morning rush hour observations, what fraction had heavy traffic?
 Parameters|Here x is the observed input and θ is a model parameter. A semicolon separates them. Some authors use a comma instead.
 Conditional probability|Among outcomes where B occurs, measure the fraction where A also occurs. B must have positive probability.
 Bayes’ rule|Multiply the prior for θ by the likelihood of data D and divide by the marginal probability of D to get the posterior.
